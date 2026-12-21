@@ -1,0 +1,10 @@
+# Data files are large: download from Kaggle (see README)
+data/*
+!data/.gitkeep
+
+# Jupyter autosaves and Python cache
+.ipynb_checkpoints/
+__pycache__/
+
+# macOS system files
+.DS_Store
