@@ -114,7 +114,7 @@ Global temperature and precipitation trends over time, seasons by hemisphere, di
 - Pollution–weather relationships are correlations, not proof of cause.
 
 ## Demo video
-VIDEO_PLACEHOLDER
+https://drive.google.com/drive/folders/1yLAu62tzqVe0yRBqYXBOvcoQcVRebfw4?usp=drive_link
 
 ## Author
 Subhashree Thapa
